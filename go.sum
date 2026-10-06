@@ -1,8 +1,8 @@
-github.com/usbarmory/tamago v1.26.5 h1:k21IAFiXGmibfPn3SYx0XLNXdqDrAgXiIgKSbI5LZ1k=
-github.com/usbarmory/tamago v1.26.5/go.mod h1:HZkb+ZkzFl8aCxAuF7exsKX+XaNM0mYG9Iv7ooX1WDY=
-github.com/usbarmory/tamago-example v0.0.0-20260720090426-8fb49c2ce994 h1:suH4gM8ivgcp6Cb2saP7odOKMYC2mmwuT3Z1N5zaha0=
-github.com/usbarmory/tamago-example v0.0.0-20260720090426-8fb49c2ce994/go.mod h1:kPZ2eZ9AT83O+77h42mJqlYDFq6erH6iP2Pkz8dcUkY=
-golang.org/x/sys v0.45.0 h1:dO4czNzziLiiXplLQgBCEpCvXQ3dnkn0SdaZSYdQ+FY=
-golang.org/x/sys v0.45.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
-golang.org/x/term v0.43.0 h1:S4RLU2sB31O/NCl+zFN9Aru9A/Cq2aqKpTZJ6B+DwT4=
-golang.org/x/term v0.43.0/go.mod h1:lrhlHNdQJHO+1qVYiHfFKVuVioJIheAc3fBSMFYEIsk=
+github.com/usbarmory/tamago v1.27.2-0.20261005122028-9e72834d5757 h1:dLIgCDm6eYYIHJYIv01zL7HIlvNKqzgLD5nu1nSzvHM=
+github.com/usbarmory/tamago v1.27.2-0.20261005122028-9e72834d5757/go.mod h1:nLuV/bBHbtlpWOJftse7cr219b/Z6vitr5fyv/OHkK4=
+github.com/usbarmory/tamago-example v0.0.0-20261005124747-49c85ca96952 h1:qQznD8vdAnplJDEQ3tQxwAKYOc9XjTF35nwOkh3v3rY=
+github.com/usbarmory/tamago-example v0.0.0-20261005124747-49c85ca96952/go.mod h1:odHMB1npQKKkQeNRTWOj76MCU1R7CAsAoVbGhe0xRrM=
+golang.org/x/sys v0.47.0 h1:o7XGOvZQCADBQQ4Y7VNq2dRWQR7JmOUW8Kxx4ZsNgWs=
+golang.org/x/sys v0.47.0/go.mod h1:4GL1E5IUh+htKOUEOaiffhrAeqysfVGipDYzABqnCmw=
+golang.org/x/term v0.45.0 h1:NwWyBmoJCbfTHpxrWoZ9C6/VxOf7ic219I8xZZFdrf0=
+golang.org/x/term v0.45.0/go.mod h1:9aqxs0blBcrm/n0L9QW0aRVD+ktan8ssZromtqJC43w=
