@@ -17,10 +17,12 @@ This project requires the experimental `GOOS=tamago` compiler branch
 such branch extends mainline [tamago](https://github.com/usbarmory/tamago/wiki)
 to support the following:
 
-  * `GOSOFT=1`: compiler build time variable to enable soft float for `riscv64`, removing
-    requirement for `ad` extensions and forcing single-threaded operation.
+  * `GOEXPERIMENT=softfloat`: toolchain experiment to enable soft float for
+    `riscv64`, removing requirement for `ad` extensions and forcing
+    single-threaded operation.
 
-  * `tiny`: tamago library build tag for considerable reduction of RAM allocation requirements.
+  * `tiny`: tamago library build tag for considerable reduction of RAM
+    allocation requirements.
 
 Supported RISC-V targets
 ========================
@@ -38,11 +40,6 @@ unzip tamago1.27.1-softfloat.zip
 cd tamago-go-tamago1.27.1-softfloat/src && ./all.bash
 cd ../bin && export TAMAGO=`pwd`/go
 ```
-
-> [!NOTE]
-> As `GOSOFT=1` not accounted in Go build ID, it is advised to
-> `go clean -cache` before compiling for the first time with the `GOSOFT=1`
-> enabled compiler.
 
 Building and running
 --------------------
