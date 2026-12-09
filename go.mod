@@ -1,9 +1,9 @@
 module github.com/usbarmory/kotama
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/usbarmory/tamago v1.27.4
+	github.com/usbarmory/tamago v1.27.5
 	github.com/usbarmory/tamago-example v0.0.0-20261009094555-613202bc3043
 )
 
