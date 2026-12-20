@@ -24,6 +24,12 @@ to support the following:
   * `tiny`: tamago library build tag for considerable reduction of RAM
     allocation requirements.
 
+Authors
+=======
+
+Andrea Barisani  
+andrea@inversepath.com
+
 Supported RISC-V targets
 ========================
 
